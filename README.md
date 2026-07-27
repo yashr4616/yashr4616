@@ -1,6 +1,6 @@
 # 👋 Hi, I'm **Yash Rane**
 
-🎓 **Final Year B.Tech Student – Artificial Intelligence & Machine Learning**  
+🎓 **B.Tech in Artificial Intelligence & Machine Learning**  
 💡 Passionate about **Machine Learning, Deep Learning, NLP, and AI Engineering**  
 🚀 Building projects in **Computer Vision, Image Generation Models, NLP, and ML systems**
 
@@ -9,7 +9,7 @@
 ## 🔥 About Me  
 - 🌱 Currently learning **RL, and Image Generation Models (LoRA, Flex)**  
 - 🤖 Interested in **open-source contributions**, and real-world ML pipelines  
-- 💼 Actively looking for **AI/ML internships** (startups & research-based companies)  
+- 💼 Actively looking for **AI/ML jobs** (startups & research-based companies)  
 - 💡 I enjoy solving real-world problems using intelligent systems  
 
 ---
@@ -24,13 +24,13 @@
 - CV: OpenCV, Mediapipe, YOLO
 
 ### **Technologies**
-- **Python**, **NodeJS**, **ExpressJS** 
+- **Python** 
 - NumPy, Pandas, Scikit-learn  
 - TensorFlow, PyTorch  
 - Matplotlib, Seaborn  
 - MySQL, MongoDB  
 - Git, GitHub  
-- LangChain, LangGraph, FastMCP
+- LangChain, LangGraph, FastMCP, LangSmith
 
 ---
 
